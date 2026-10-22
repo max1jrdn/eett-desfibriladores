@@ -1,0 +1,6 @@
+# macOS
+.DS_Store
+
+# Temporales de Office
+~$*
+.~lock.*
